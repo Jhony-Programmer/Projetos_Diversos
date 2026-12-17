@@ -1,0 +1,90 @@
+body {
+    background-image: url(components/images/pexels-pramodtiwari-14483467.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+
+    background-color: #E5C365;
+    padding: 5px;
+}
+
+header p {
+    margin-left: 30px;
+    margin-top: 20px;
+    font-size: large;
+}
+
+header nav ul {
+    list-style-type: none;
+    margin-right: 30px;
+    /* border:2px solid red; */
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-right: 15px;
+    text-transform: uppercase;
+    font-size: 12px;
+
+    padding: 5px;
+    border: 0.5px solid gray;
+    border-radius: 999px;
+}
+
+li:hover {
+    transition: 0.5s;
+    background-color: gray;
+}
+
+form input {
+    background-color: #2552B3;
+    border-radius: 999px;
+    padding: 7px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+body,
+p,
+button {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+
+
+h1 {
+    font-family: 'Syne', sans-serif;
+    letter-spacing: -0.02em;
+    /* Um leve tracking negativo deixa os títulos ainda mais elegantes */
+
+    text-align: center;
+    margin-top: 30px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 75vh;
+}
+
+section{
+    max-width: 70vh;
+    margin: 40px 40px 100px 40px;
+}
+
+form{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}

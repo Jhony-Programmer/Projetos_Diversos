@@ -1,0 +1,16 @@
+header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+header p{
+    text-indent: 15px;
+}
+
+main p{
+    text-align: center;
+    background-color: black;
+    color: white;
+}
